@@ -36,7 +36,7 @@ Mood, sleep, and stress tracking with visual summaries and a testable chat reque
 
 ## Skills
 
-- **Applications:** Python, FastAPI, SwiftUI, React, Kotlin, Retrofit, SQLite, PostgreSQL
-- **AI/ML:** PyTorch, Hugging Face Transformers and PEFT (LoRA, DoRA), vLLM, model evaluation, uncertainty estimation, representation analysis
-- **Infrastructure:** Slurm on multi-GPU A100 clusters, tensor-parallel inference, GitHub Actions
-- **Verification:** pytest, unittest, JUnit, native iOS tests, multi-seed experiments, reproducible run metadata
+- **Languages:** Python, Swift, Kotlin, JavaScript, SQL
+- **Software engineering:** REST APIs, full-stack web (FastAPI, React), iOS and Android development, relational databases
+- **Machine learning:** PyTorch, Hugging Face, LLM fine-tuning and evaluation, efficient inference
+- **Tools and practices:** Git, Linux, GPU clusters, CI/CD, automated testing, reproducible experiments
